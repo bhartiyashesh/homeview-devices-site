@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HomeView Devices Support</title>
+<style>
+  :root {
+    --teal: #0399b3;
+    --amber: #feb516;
+    --ink: #0e2730;
+    --soft: #f5fafc;
+    --border: #d6e7eb;
+  }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--soft);
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+  h1 {
+    color: var(--teal);
+    font-size: 36px;
+    margin: 0 0 16px;
+  }
+  .home {
+    display: inline-block;
+    margin-bottom: 24px;
+    text-decoration: none;
+    color: var(--teal);
+    font-weight: 600;
+  }
+  .contact {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin: 24px 0 36px;
+  }
+  .contact a {
+    color: var(--teal);
+    font-weight: 700;
+  }
+  h2 {
+    margin-top: 36px;
+    font-size: 20px;
+  }
+  details {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  details[open] { background: #ecf6f8; }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  details p { margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="index.html" class="home">&larr; HomeView Devices</a>
+  <h1>Support</h1>
+  <p>Need help, found a bug, want a feature? Email and you&rsquo;ll get a real reply from a real person, usually within a day or two.</p>
+
+  <div class="contact">
+    <strong>Contact:</strong> <a href="mailto:bhartiyashesh@gmail.com?subject=HomeView%20Devices%20support">bhartiyashesh@gmail.com</a>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <details>
+    <summary>The app shows &ldquo;No Home Found&rdquo;.</summary>
+    <p>Your Apple TV needs to be signed in to the same iCloud account as the iPhone or iPad that owns your HomeKit Home, and that Home needs to have at least one accessory paired. Open the Home app on your phone first, confirm you can see your devices there, then return to HomeView Devices on the TV.</p>
+  </details>
+
+  <details>
+    <summary>The app shows &ldquo;Permission Needed&rdquo;.</summary>
+    <p>On the Apple TV, open Settings, then Apps, then HomeView Devices, and turn on Home access. The app will refresh automatically when you reopen it.</p>
+  </details>
+
+  <details>
+    <summary>I tap the temperature buttons but nothing changes.</summary>
+    <p>The thermostat must not be in Off mode. Scroll down to the mode picker on the detail screen and choose Heat, Cool, or Auto first. The Cooler and Warmer buttons stay grayed out while a thermostat is off.</p>
+  </details>
+
+  <details>
+    <summary>My new thermostat is not showing up.</summary>
+    <p>Pair the thermostat in the Home app on your iPhone first. New accessories appear automatically the next time you open HomeView Devices on the TV. If it still does not appear, restart the app by holding the TV button on the Siri Remote and swiping HomeView Devices up.</p>
+  </details>
+
+  <details>
+    <summary>My change takes a moment to apply.</summary>
+    <p>HomeKit sends your change to the thermostat over your network. Most thermostats apply changes within one or two seconds. The yellow &ldquo;Saving your change&rdquo; pill appears on screen until HomeKit confirms.</p>
+  </details>
+
+  <details>
+    <summary>Does this app work in the tvOS simulator?</summary>
+    <p>No. The Apple TV simulator does not provide a HomeKit Home, so the app can only run on a real Apple TV.</p>
+  </details>
+
+  <h2>System requirements</h2>
+  <ul>
+    <li>Apple TV running tvOS 17 or later</li>
+    <li>A HomeKit compatible thermostat paired in the Apple Home app</li>
+    <li>Apple TV signed in to the same iCloud account as the Home owner</li>
+  </ul>
+</main>
+</body>
+</html>
